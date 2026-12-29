@@ -5,10 +5,35 @@
 @import "tailwindcss";
 
 .dark-theme {
-    background-color: #1e293b;
-    color: #d1d5db;
+    /* background-color: #1e293b;
+    color: #d1d5db; */
+    background-color: #1f1f1f;
+    color: #d1d5db; /* #aeaeae серый */
 }
 
 .white-theme{
     
+}
+
+h1{
+    font-size: 2em;
+}
+
+p + .size_mass{
+    font-size: 14px;
+}
+
+p + .item-description{
+    font-size: 14px;
+    color: #969696;
+}
+
+.combo-item {
+    box-shadow: rgba(142, 142, 148, 0.575) 0px 6px 20px; 
+    /* 
+    rgba(206, 206, 214, 0.733) 
+    rgba(142, 142, 148, 0.575) - серый
+    rgba(40, 40, 196, 0.781) - темно-синий
+    
+    */
 }

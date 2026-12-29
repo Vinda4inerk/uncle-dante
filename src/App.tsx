@@ -3,6 +3,8 @@ import { useState } from 'react';
 /* import { Route } from 'react-router-dom'; */
 import { Header } from './components/Header.tsx';
 import { Body } from './components/Body.tsx';
+import { Constructor } from './components/constuctor/Constuctor.tsx';
+
 /* import { Body } from './components/Body.tsx'; */
 
 
@@ -53,6 +55,7 @@ function App() {
         <Header></Header>
       </header>
       <Body></Body>
+      <Constructor></Constructor>
     </div>
   );
 }
